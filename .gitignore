@@ -1,0 +1,17 @@
+# Binary
+muni
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+
+# Local config
+*.local.*
+*.local
+.env
+.env.*
